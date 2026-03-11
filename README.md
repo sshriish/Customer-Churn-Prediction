@@ -1,3 +1,7 @@
+## Run the Notebook
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sshriish/Customer-Churn-Prediction/blob/main/Churn_ML.ipynb)
+
 # Customer Churn Prediction
 
 ## Project Overview
