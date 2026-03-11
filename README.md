@@ -1,25 +1,44 @@
 # Customer Churn Prediction
 
 ## Project Overview
-This project predicts whether a customer will churn using machine learning models.
+This project predicts whether a customer will churn (leave a service) using machine learning models.
 
-## Models Used
+## Dataset
+The dataset contains customer information such as:
+- Tenure
+- Monthly Charges
+- Contract Type
+- Payment Method
+- Internet Service
+
+## Machine Learning Models Used
 - Logistic Regression
 - Random Forest
 - CatBoost
 
 ## Evaluation Metrics
+Models were evaluated using:
 - F1 Score
-- ROC AUC
+- ROC AUC Score
 
-## Features
-- Customer tenure
-- Monthly charges
-- Contract type
-- Payment method
+## Workflow
+1. Data preprocessing
+2. Feature engineering
+3. Train-test split
+4. Model training
+5. Model comparison
+6. Feature importance analysis
 
-## Tools
+## Tools & Libraries
 - Python
-- Scikit-learn
 - Pandas
+- NumPy
+- Scikit-learn
 - Matplotlib
+- CatBoost
+
+## Business Impact
+The model helps businesses identify customers likely to churn so they can provide retention offers and reduce customer loss.
+
+## Author
+Shrish Sharan
